@@ -24,14 +24,14 @@ clubs
    ├── games.away_club_id
    └── appearances.player_club_id
 
-games  ← appearances.game_id
+games  ← appearances.game_id  
 players ← appearances.player_id
 ```
 
 ## Per table
 - **competitions**: PK competition_id. Drop: competition_code, domestic_league_code, country_id, url
 - **clubs**: PK club_id. Drop: total_market_value, net_transfer_record, filename, url, club_code
-- **players**: PK player_id. Drop: first_name, last_name, player_code, current_club_name,
+- **players**: PK player_id. Drop: first_name, last_name, player_code, current_club_name,current_national_team_id
   current_club_domestic_competition_id, image_url, url
 - **games**: PK game_id. Drop: home_club_name, away_club_name, competition_type, url, aggregate,
   home_club_formation, away_club_formation
